@@ -1,0 +1,14 @@
+# Glacier-Liste: eine Zeile pro Spieler
+#
+#   Minecraft-Name | Cape-Datei | Cosmetics
+#
+# Cape-Datei: genau so geschrieben wie im Ordner capes (auch groß und klein).
+# Cosmetics:  Krone, Heiligenschein, Hörner, Flügel, Kristalle (mit Komma dazwischen)
+# Nichts davon? Einfach - hinschreiben. Zeilen mit # am Anfang zählen nicht.
+#
+# Beispiele:
+#   Steve | beispiel.png | Krone, Flügel
+#   Alex | - | Heiligenschein
+#
+# Ab hier deine Spieler:
+
